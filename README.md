@@ -8,6 +8,11 @@ It runs in the system tray and stays out of your way. Click the icon to stop you
 **Note that i have messed up the icons so they appear small**
 
 
+## Quick start
+
+[Download](https://github.com/mzfgnb/SimpleCaffeine/releases) latest available release and run it!
+
+
 ## Requirements
 
 - Windows
